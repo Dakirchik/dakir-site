@@ -64,6 +64,8 @@ summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .stories .story-summary{margin:24px 0 0}
 .bio{background:var(--card);border-block:1px solid var(--rule)}
 .about .lead{max-width:35ch;color:inherit;font-size:clamp(18px,1.6vw,24px);line-height:1.54}
+.employer{color:var(--lav);white-space:nowrap;text-decoration:underline;text-underline-offset:.18em}
+.employer:hover,.employer:focus-visible{text-decoration-thickness:.12em}
 h3{margin:0}
 h3 svg.i,.profiles .i{color:var(--lav);width:26px;height:26px}
 article+article,.webinar{margin-top:32px;border-top:1px solid var(--rule);padding-top:32px}
